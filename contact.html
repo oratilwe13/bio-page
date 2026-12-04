@@ -3,125 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Oratile</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-
-        nav {
-            background-color: #0055aa;
-            text-align: center;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        nav a:hover {
-            color: yellow;
-        }
-
-        .container {
-            width: 80%;
-            max-width: 600px;
-            margin: 30px auto;
-            background-color: white;
-            padding: 20px;
-            border-radius: 10px;
-        }
-
-        h2 {
-            color: #003366;
-        }
-
-        label {
-            display: block;
-            margin-top: 10px;
-        }
-
-        input, textarea {
-            width: 100%;
-            padding: 10px;
-            margin-top: 5px;
-        }
-
-        button {
-            background-color: #003366;
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            margin-top: 15px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #0055aa;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 15px;
-            margin-top: 20px;
-        }
-    </style>
+    <title>Contact | Oratilwe Chilombo</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- Header -->
     <header>
-        <h1>Contact Me</h1>
-        <p>Get In Touch</p>
+        <div class="logo">Oratilwe Chilombo</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html" active>Contact</a>
-    </nav>
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <h1>Contact Me</h1>
+        <p>Feel free to send me a message, project idea, or feedback.</p>
 
-    <div class="container">
+        <form id="contactForm">
 
-        <h2>Send Me a Message</h2>
-
-        <form>
-            <label for="name">Full Name</label>
+            <!-- Name -->
+            <label for="name">Name</label>
             <input type="text" id="name" placeholder="Enter your name">
 
-            <label for="email">Email Address</label>
+            <!-- Email -->
+            <label for="email">Email</label>
             <input type="email" id="email" placeholder="Enter your email">
 
-            <label for="message">Message</label>
-            <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+            <!-- Topic Dropdown -->
+            <label for="topic">Topic</label>
+            <select id="topic">
+                <option value="General Question">General Question</option>
+                <option value="Project Idea">Project Idea</option>
+                <option value="Feedback">Feedback</option>
+            </select>
 
-            <button type="submit">Send Message</button>
+            <!-- Message -->
+            <label for="message">Message</label>
+            <textarea id="message" rows="6" placeholder="Type your message here"></textarea>
+
+            <!-- Preferred Reply -->
+            <label>Preferred Reply</label>
+
+            <div class="radio-group">
+                <input type="radio" id="emailReply" name="reply" value="Email" checked>
+                <label for="emailReply">Email</label>
+
+                <input type="radio" id="phoneReply" name="reply" value="Phone">
+                <label for="phoneReply">Phone</label>
+            </div>
+
+            <!-- Phone Number -->
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+
+            <!-- Submit Button -->
+            <button type="submit">Send</button>
+
         </form>
 
-        <h2>Contact Information</h2>
-        <p>Email: oratilwechilombo510@gmail.com</p>
-        <p>Phone: +27 060 276 2089</p>
-        <p>Location: Rustenburg, South Africa</p>
+        <p id="formMessage"></p>
+    </section>
 
-    </div>
+    <!-- JavaScript Validation -->
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
 
-    <footer>
-        <p>&copy; 2026 Oratile. All Rights Reserved.</p>
-    </footer>
+            event.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+            let message = document.getElementById("message").value.trim();
+            let formMessage = document.getElementById("formMessage");
+
+            if (name === "" || message.length < 10) {
+                formMessage.style.color = "red";
+                formMessage.innerHTML =
+                "Please enter your name and a message of at least 10 characters.";
+            } else {
+                formMessage.style.color = "green";
+                formMessage.innerHTML =
+                "Thanks! Your message was received.";
+            }
+        });
+    </script>
 
 </body>
 </html>

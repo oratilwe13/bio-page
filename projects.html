@@ -3,133 +3,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Oratile</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-
-        nav {
-            background-color: #0055aa;
-            text-align: center;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        nav a:hover {
-            color: yellow;
-        }
-
-        .container {
-            width: 80%;
-            margin: 20px auto;
-        }
-
-        .project {
-            background-color: white;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 2px 5px gray;
-        }
-
-        .project h3 {
-            color: #003366;
-        }
-
-        .btn {
-            display: inline-block;
-            background-color: #003366;
-            color: white;
-            padding: 10px 15px;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        .btn:hover {
-            background-color: #0055aa;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-    </style>
+    <title>Projects | Oratilwe Chilombo</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- Header -->
     <header>
-        <h1>My Projects</h1>
-        <p>Projects I Have Worked On</p>
+        <div class="logo">Oratilwe Chilombo</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html" active >Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <!-- Project Overview -->
+    <section class="project-overview">
+        <h1>Project Overview</h1>
 
-    <div class="container">
+        <p>
+            This portfolio website was created to showcase my skills,
+            learning journey, and projects as a System Development learner.
+        </p>
 
-        <div class="project">
-            <h3>Professional Portfolio Website</h3>
+        <h2>Project Objectives</h2>
+        <ul>
+            <li>Create a professional online portfolio.</li>
+            <li>Showcase my web development skills.</li>
+            <li>Display my projects and achievements.</li>
+            <li>Provide contact information.</li>
+            <li>Practice HTML, CSS, Java, and JavaScript.</li>
+        </ul>
+    </section>
+
+    <!-- Website Pages Table -->
+    <section class="website-pages">
+        <h2>Website Pages</h2>
+
+        <table border="1">
+            <tr>
+                <th>Page</th>
+                <th>Purpose</th>
+                <th>Main Content</th>
+            </tr>
+
+            <tr>
+                <td>Home</td>
+                <td>Welcome visitors</td>
+                <td>Introduction, Hero Section, Portfolio Overview</td>
+            </tr>
+
+            <tr>
+                <td>About</td>
+                <td>Provide personal information</td>
+                <td>Learning Journey, Skills, Career Goals</td>
+            </tr>
+
+            <tr>
+                <td>Projects</td>
+                <td>Show portfolio projects</td>
+                <td>Project Information and Technologies</td>
+            </tr>
+
+            <tr>
+                <td>Contact</td>
+                <td>Allow communication</td>
+                <td>Contact Form and Contact Details</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Technologies Used -->
+    <section class="technologies">
+        <h2>Technologies Used</h2>
+
+        <details>
+            <summary>HTML</summary>
             <p>
-                A personal portfolio website developed using HTML and CSS
-                to showcase my skills, achievements, and projects.
+                HTML is used to structure and organize web page content.
             </p>
-            <a href="#" class="btn">View Project</a>
+        </details>
+
+        <details>
+            <summary>CSS</summary>
+            <p>
+                CSS is used to style and design the appearance of web pages.
+            </p>
+        </details>
+
+        <details>
+            <summary>Java</summary>
+            <p>
+                Java is a programming language used to build software
+                applications and strengthen problem-solving skills.
+            </p>
+        </details>
+
+        <button onclick="showMessage()">Show Technology Details</button>
+        <p id="techMessage"></p>
+    </section>
+
+    <!-- Technology Comparison Table -->
+    <section class="comparison">
+        <h2>Technology Comparison</h2>
+
+        <table border="1">
+            <tr>
+                <th>Technology</th>
+                <th>Main Purpose</th>
+                <th>Example</th>
+            </tr>
+
+            <tr>
+                <td>HTML</td>
+                <td>Create page structure</td>
+                <td>Headings, paragraphs, forms</td>
+            </tr>
+
+            <tr>
+                <td>CSS</td>
+                <td>Style web pages</td>
+                <td>Colors, layouts, animations</td>
+            </tr>
+
+            <tr>
+                <td>Java</td>
+                <td>Develop software applications</td>
+                <td>Banking System, Desktop Applications</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <h2>Features of My Portfolio</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Navigation</h3>
+                <p>
+                    Easy-to-use navigation links between pages.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Consistent Design</h3>
+                <p>
+                    A professional and consistent look throughout the website.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Technology Explorer</h3>
+                <p>
+                    Learn about technologies used in the project.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- What I Have Learned -->
+    <section class="learning">
+        <h2>What I Have Learned</h2>
+
+        <ol>
+            <li>How to structure web pages using HTML.</li>
+            <li>How to design websites using CSS.</li>
+            <li>How to create tables and forms.</li>
+            <li>How to use JavaScript for interactivity.</li>
+            <li>How to organize a professional portfolio website.</li>
+        </ol>
+    </section>
+
+    <!-- My Projects -->
+    <section class="projects">
+        <h2>My Projects</h2>
+
+        <div class="filter-buttons">
+            <button onclick="filterProjects('all')">All</button>
+            <button onclick="filterProjects('html')">HTML</button>
+            <button onclick="filterProjects('css')">CSS</button>
         </div>
 
-        <div class="project">
-            <h3>Student Registration System</h3>
-            <p>
-                A system designed to manage student records and registration
-                information efficiently.
-            </p>
-            <a href="#" class="btn">View Project</a>
+        <div class="project-container">
+
+            <div class="project-card html">
+                <h3>Bio Page</h3>
+                <p>Personal biography webpage built with HTML.</p>
+            </div>
+
+            <div class="project-card css">
+                <h3>Portfolio Design</h3>
+                <p>Responsive portfolio website styled with CSS.</p>
+            </div>
+
+            <div class="project-card html">
+                <h3>Contact Form</h3>
+                <p>HTML contact form for user communication.</p>
+            </div>
+
         </div>
+    </section>
 
-        <div class="project">
-            <h3>Calculator Application</h3>
-            <p>
-                A simple calculator built with HTML, CSS, and JavaScript
-                to perform basic mathematical operations.
-            </p>
-            <a href="#" class="btn">View Project</a>
-        </div>
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            document.getElementById("techMessage").innerHTML =
+                "HTML structures a webpage, CSS styles it, and Java adds programming logic.";
+        }
 
-        <div class="project">
-            <h3>Library Management System</h3>
-            <p>
-                A project designed to help manage books, borrowing records,
-                and library members.
-            </p>
-            <a href="#" class="btn">View Project</a>
-        </div>
+        function filterProjects(category) {
+            let projects = document.querySelectorAll(".project-card");
 
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Oratile. All Rights Reserved.</p>
-    </footer>
+            projects.forEach(project => {
+                if (category === "all") {
+                    project.style.display = "block";
+                } else if (project.classList.contains(category)) {
+                    project.style.display = "block";
+                } else {
+                    project.style.display = "none";
+                }
+            });
+        }
+    </script>
 
 </body>
 </html>
